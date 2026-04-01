@@ -1,4 +1,4 @@
-# 🏠 House Price Prediction System
+# 🏠 Property Price Estimator
 
 A Machine Learning based web application that predicts house prices based on various features such as location, square footage, number of bedrooms, and bathrooms.
 
