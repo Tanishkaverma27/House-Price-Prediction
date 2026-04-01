@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Model files
+artifacts/
+*.pickle
+*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
